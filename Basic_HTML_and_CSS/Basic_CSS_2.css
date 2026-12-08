@@ -1,6 +1,20 @@
+body {
+    background-color: darkslategrey;
+    text-align: center;
+    font-size: xx-large;
+}
+
+
 p {
     color:snow;
-    background-color: darkslategrey;
     font-weight: bold;
-    text-align: center;
+    text-shadow: 4px 4px black;
 }
+
+.pEnhanced {
+    color:beige;
+    font-size: larger;
+    
+    font-style: oblique;
+}
+
