@@ -1,0 +1,5 @@
+Full CSS reference:
+https://www.w3schools.com/cssref/index.php
+
+Google font library:
+https://fonts.google.com/
